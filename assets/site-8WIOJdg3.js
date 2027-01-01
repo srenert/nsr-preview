@@ -1,0 +1,1 @@
+var e=`North Shore Rhythmic Gymnastics`,t=`https://www.instagram.com/northshorerhythmics/`,n=[{to:`/`,label:`Home`},{to:`/programs`,label:`Programs`},{to:`/team`,label:`Our Team`},{to:`/locations`,label:`Locations`},{to:`/about`,label:`About`},{to:`/contact`,label:`Contact`}];export{n,e as r,t};

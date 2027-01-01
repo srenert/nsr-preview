@@ -1,0 +1,1 @@
+import{r as e}from"./site-8WIOJdg3.js";function t(t,n){return[{title:`${t} | ${e}`},{name:`description`,content:n}]}export{t};

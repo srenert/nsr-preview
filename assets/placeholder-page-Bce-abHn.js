@@ -1,0 +1,1 @@
+import{t}from"./jsx-runtime-DUweLbbH.js";var e=t();function n({heading:t,text:n}){return e.jsxs(`div`,{className:`container page`,children:[e.jsx(`h1`,{children:t}),e.jsx(`p`,{children:n})]})}export{n as t};

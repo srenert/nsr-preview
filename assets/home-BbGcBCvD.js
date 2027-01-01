@@ -1,0 +1,1 @@
+import{a}from"./components-Cg1m3Cuu.js";import{t}from"./page-meta-D8DeG7rA.js";import{t as n}from"./jsx-runtime-DUweLbbH.js";var r=n(),i=()=>t(`Admin`,`Admin home.`),e=a(function(){return r.jsxs(`div`,{className:`container page`,children:[r.jsx(`h1`,{children:`Admin`}),r.jsx(`p`,{children:`Admin content will appear here.`})]})});export{e as default,i as meta};
