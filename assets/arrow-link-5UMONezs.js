@@ -1,1 +1,0 @@
-import{t}from"./lib-BgmU8Z0u.js";import{t as e}from"./jsx-runtime-DUweLbbH.js";var n=e();function r({children:e,...r}){return n.jsxs(t,{...r,children:[e,` `,n.jsx(`span`,{className:`arrow`,"aria-hidden":`true`,children:`→`})]})}export{r as t};

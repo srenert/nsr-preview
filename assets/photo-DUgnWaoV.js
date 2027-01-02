@@ -1,1 +1,0 @@
-import{t}from"./jsx-runtime-DUweLbbH.js";var e=t();function n({photo:t,sizes:n,priority:r=!1,reveal:i}){return e.jsx(`img`,{"data-reveal":i,alt:t.alt,width:t.width,height:t.height,loading:r?`eager`:`lazy`,fetchPriority:r?`high`:`auto`,decoding:r?`auto`:`async`,style:{objectPosition:t.focus},sizes:n,srcSet:t.srcSet,src:t.src})}export{n as t};
